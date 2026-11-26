@@ -1,56 +1,71 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><title>Songzhan Li - CV</title><style>
-  @page { size: A4; margin: 13mm 15mm 13mm 15mm; }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body {
-    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
-    font-size: 12px; line-height: 1.48; color: #1c1c1c;
-    width: 100%;
-  }
-  .head { text-align: center; border-bottom: 2px solid #222; padding-bottom: 10px; margin-bottom: 14px; }
-  .head h1 { margin: 0 0 4px; font-size: 24px; letter-spacing: 2px; color: #000; }
-  .head .sub { font-size: 12px; color: #333; margin: 0; }
-  .head .contact { font-size: 11px; color: #444; margin: 6px auto 0; max-width: 680px; }
-  .head .contact span { white-space: nowrap; }
-  section { margin-bottom: 9px; page-break-inside: avoid; }
-  .stitle { font-size: 14px; font-weight: 700; color: #000; border-bottom: 1px solid #bbb; padding-bottom: 2px; margin: 0 0 7px; letter-spacing: .5px; }
-  .row { margin: 2px 0; }
-  .grp { margin: 7px 0 2px; font-weight: 700; font-size: 12.5px; }
-  ul { margin: 3px 0 4px; padding-left: 18px; }
-  li { margin: 2.5px 0; }
+@page { size: A4; margin: 12mm 15mm; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Microsoft YaHei", "Segoe UI", sans-serif; font-size: 13px; line-height: 1.42; color: #222; }
+.head { text-align: left; margin-bottom: 7px; }
+.head h1 { margin: 0 0 3px; font-size: 30px; line-height: 1.2; font-weight: 700; color: #1f4e70; letter-spacing: 0; }
+.head .sub { margin: 0 0 3px; font-size: 11.6px; }
+.head .contact { margin: 0; font-size: 11.6px; line-height: 1.45; }
+.head .contact span { white-space: nowrap; }
+section { margin: 0 0 7px; break-inside: avoid; }
+.stitle { margin: 0 0 6px; padding: 2px 1px 3px; font-size: 15px; line-height: 1.25; font-weight: 700; color: #1f4e70; background: #e9f1f8; border-bottom: 1px solid #c4d9e8; }
+p { margin: 4px 0; }
+.row { margin: 4px 0; }
+.grp { margin: 5px 0 2px; font-weight: 700; font-size: 13px; }
+ul { margin: 3px 0 4px; padding-left: 15px; }
+li { margin: 1px 0; padding-left: 0; }
+.edu-line { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.edu-line .date { white-space: nowrap; font-size: 12px; font-weight: 400; }
 
-body { font-size: 11.5px; line-height: 1.42; }
-section { margin-bottom: 8px; }
-p { margin: 5px 0; }
+body { font-size: 12.5px; line-height: 1.4; }
+
+a { color: inherit; text-decoration: none; }
+.entry { break-inside: avoid; }
+.entry-title { margin: 6px 0 3px; }
 </style></head><body>
 <div class="head"><h1>Songzhan Li</h1>
-<p class="sub">Harbin Institute of Technology (Main Campus) · School of Future Technology · Yongtan Honors Class · Undergraduate (3rd year)</p>
-<p class="contact">Mobile 13943581356 | WeChat 13943581356 | QQ 3066537460<br>Email 2024111368@stu.hit.edu.cn | GitHub github.com/hajimimanb</p></div>
+<p class="contact">Mobile 13943581356 | WeChat 13943581356 | QQ 3066537460<br>
+Email 2024111368@stu.hit.edu.cn | GitCode <a href="https://gitcode.com/lasth0pe">gitcode.com/lasth0pe</a></p></div>
 <section><h2 class="stitle">Education</h2>
-<p>Harbin Institute of Technology (Main Campus) · School of Future Technology · Yongtan Honors Class<br>Undergraduate, 2024-2028</p>
-<ul><li>Rank: <b>22 / 192 (Top 10% in major)</b>; holds graduate recommendation (Bao-Yan) qualification</li><li>CET-6: <b>552</b></li></ul></section>
+<p class="edu-line"><b>Harbin Institute of Technology (Main Campus)</b><span class="date">2024-2028</span></p>
+<p>Undergraduate, School of Future Technology · Yongtan Honors Class (Academician-led Program), Information and Electronics</p>
+<ul><li>Ranked <b>22 / 192 (top 11.5%)</b>. Eligible for direct PhD admission by recommendation, with projected PhD graduation in 2032. People's Scholarship recipient.</li><li>CET-6: 552. Comfortable reading research papers in English.</li></ul></section>
+<section><h2 class="stitle">Technical Skills</h2>
+<ul>
+<li>Undergraduate STEM course average: 96. Ranked first provincially in a high school mathematics exam and earned seven provincial first or second prizes in STEM competitions.</li>
+<li>Proficient in Python and C++, with eight years of programming experience and two provincial first prizes in informatics. Experienced in AI-assisted coding, requirements alignment, team collaboration, and human review.</li>
+<li>Foundations in machine learning, deep learning, reinforcement learning, and computer vision. Familiar with multimodal learning and agent coordination.</li>
+</ul></section>
 <section><h2 class="stitle">Research Experience</h2>
-<p><b>Prof. Yushi Chen's Group | Research Student (2025-present)</b></p>
-<p>Research on <b>hyperspectral data augmentation</b> using deep learning for model design and experimental validation; currently preparing a <b>first-author paper</b>. Experience in data processing, model implementation, ablation and comparison experiments, result analysis, and manuscript writing.</p>
-<p><b>Prof. Wangmeng Zuo's Group | Undergraduate Research Intern (ongoing)</b></p>
-<p>Research on <b>long video generation</b>, including <b>multi-shot long video generation</b> and <b>single-take long video generation</b>, alongside ongoing hyperspectral research in Prof. Yushi Chen's group.</p></section>
-<section><h2 class="stitle">Research Interests</h2>
-<p>Computer Vision · Multimodal Learning · Embodied AI (Vision-Language-Action) · World Models</p>
-<ul><li>Visual multimodal learning: multimodal representations, vision-language models, multimodal foundation models</li>
-<li>Multimodal reasoning: cross-modal understanding, visual question answering, multi-step reasoning</li>
-<li>Embodied AI (VLA): vision-language-action models, embodied perception and decision-making</li>
-<li>World models: predictive world models and spatial intelligence for planning and interaction</li></ul></section>
-<section><h2 class="stitle">Future Plan</h2><p>Build on current research internships, continue research on visual generation, and pursue a direct PhD.</p></section>
-<section><h2 class="stitle">Publications / Journals</h2><p>None (one first-author paper in preparation).</p></section>
-<section><h2 class="stitle">Honors</h2><p class="grp">University</p><ul>
-<li>Huawei Software Elite Challenge (2026): <b>Provincial Second Prize</b></li>
-<li>Ascend AI Industry Innovation Competition - 2026 Power Industry Operator Track: <b>3rd place</b>, eigh operator</li>
-<li>National-level College Student Innovation &amp; Entrepreneurship Training Program (DaChuang) project × 1</li>
-<li>Software copyright × 1; Discipline Scholarship × 1; People's Scholarship × 1</li>
-<li>Provincial freshman-year project × 1</li>
-<li>National College Mathematics Competition: Provincial First Prize × 2</li></ul>
-<p class="grp">High School (Subject Competitions)</p><ul>
-<li>Informatics: Provincial First Prize × 1, Second Prize × 1; Mathematics: Provincial Second Prize × 2</li>
-<li>Physics: Provincial First Prize × 1; Biology: Provincial Second Prize × 1; Chemistry: Provincial Third Prize × 1</li>
-</ul></section></body></html>
+<div class="entry">
+<p class="edu-line entry-title">Prof. Yushi Chen's Group | Undergraduate Thesis <span class="date">2026-present</span></p>
+<p><b>Hyperspectral Training Data Augmentation for Computer Vision and Multimodal AI</b></p>
+<ul>
+<li>Study hyperspectral data augmentation for few-shot image classification, using Vision Transformers (ViT) as the primary evaluation model. Generate training samples through spectral unmixing, perturbation, and remixing, with soft labels derived from class abundances.</li>
+<li>Use linear and generalized bilinear mixing, illumination and atmospheric variation, and SLIC superpixels to build samples near class boundaries. Preparing a first-author manuscript.</li>
+<li>Compare ViT, CNN, and SVM across Indian Pines, Pavia University, and Salinas using five fixed splits and about 50 training samples per class.</li>
+</ul></div>
+<div class="entry">
+<p class="edu-line entry-title">Prof. Wangmeng Zuo's Group | Undergraduate Research Intern (Direct PhD Track) <span class="date">2026-present</span></p>
+<p><b>MiniMax-H3 Multimodal Model | Long-Video Data Curation and Fine-Tuning Research</b></p>
+<ul>
+<li>Built a screening pipeline for multi-shot and single-take video. Checked 697 videos across four film libraries and four TV series, retaining 593 candidates totaling about 1,043 hours.</li>
+<li>Contribute to fine-tuning experiment design and preparation. Created 24 review clips for subtitle, watermark, and clarity checks to support cleaning, segmentation, and evaluation.</li>
+</ul></div>
+</section>
+<section><h2 class="stitle">Projects and Open Source</h2>
+<p><b>Ascend 910B Symmetric Eigensolver | CANN elec-ops-inspection</b> (merged <a href="https://gitcode.com/cann/elec-ops-inspection/merge_requests/96">#96</a> / <a href="https://gitcode.com/cann/elec-ops-inspection/merge_requests/102">#102</a>)</p>
+<ul>
+<li>Implemented real symmetric eigendecomposition in Ascend C using AI Core vector units and on-chip buffers. Used host-side tiling to dispatch batched or cooperative multicore execution.</li>
+<li>Optimized tridiagonalization with vectorized Householder reflections, fused reductions, and row partitioning. Used shifted QR or divide-and-conquer depending on matrix size.</li>
+<li>Built an AI-assisted optimization workflow with human code review, testing, and iteration.</li>
+</ul></section>
+<section><h2 class="stitle">Honors</h2><ul>
+<li>National Undergraduate Innovation and Entrepreneurship Training Program. Processed radar scan data and developed a real-time display for an intelligent ore-to-rock ratio analysis system.</li>
+<li>Nine provincial first or second prizes across mathematics, physics, chemistry, biology, and programming. People's Scholarship recipient.</li>
+<li>Third Prize, Huawei Software Elite Challenge. Built a high-performance C++ solution for polygon separation vectors.</li>
+<li>Ascend AI Industry Innovation Competition, Power Industry Operator Track. Third Prize in preliminaries and National Third Prize in finals.</li>
+</ul></section>
+</body></html>

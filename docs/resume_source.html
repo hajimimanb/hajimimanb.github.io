@@ -1,101 +1,75 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<title>李松展 · 简历</title>
-<style>
-  @page { size: A4; margin: 13mm 15mm 13mm 15mm; }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
-  body {
-    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
-    font-size: 11.8px; line-height: 1.45; color: #1c1c1c;
-    width: 100%;
-  }
-  .head { text-align: center; border-bottom: 2px solid #222; padding-bottom: 10px; margin-bottom: 14px; }
-  .head h1 { margin: 0 0 4px; font-size: 24px; letter-spacing: 2px; color: #000; }
-  .head .sub { font-size: 12px; color: #333; margin: 0; }
-  .head .contact { font-size: 11px; color: #444; margin: 6px auto 0; max-width: 680px; }
-  .head .contact span { white-space: nowrap; }
-  section { margin-bottom: 9px; page-break-inside: avoid; }
-  .stitle { font-size: 14px; font-weight: 700; color: #000; border-bottom: 1px solid #bbb; padding-bottom: 2px; margin: 0 0 7px; letter-spacing: .5px; }
-  .row { margin: 2px 0; }
-  .grp { margin: 7px 0 2px; font-weight: 700; font-size: 12.5px; }
-  ul { margin: 3px 0 4px; padding-left: 18px; }
-  li { margin: 2.5px 0; }
-</style>
-</head>
-<body>
+<html lang="zh-CN"><head><meta charset="UTF-8"><title>李松展 · 技术简历</title><style>
+@page { size: A4; margin: 12mm 15mm; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Microsoft YaHei", "Segoe UI", sans-serif; font-size: 13px; line-height: 1.42; color: #222; }
+.head { text-align: left; margin-bottom: 7px; }
+.head h1 { margin: 0 0 3px; font-size: 30px; line-height: 1.2; font-weight: 700; color: #1f4e70; letter-spacing: 0; }
+.head .sub { margin: 0 0 3px; font-size: 11.6px; }
+.head .contact { margin: 0; font-size: 11.6px; line-height: 1.45; }
+.head .contact span { white-space: nowrap; }
+section { margin: 0 0 7px; break-inside: avoid; }
+.stitle { margin: 0 0 6px; padding: 2px 1px 3px; font-size: 15px; line-height: 1.25; font-weight: 700; color: #1f4e70; background: #e9f1f8; border-bottom: 1px solid #c4d9e8; }
+p { margin: 4px 0; }
+.row { margin: 4px 0; }
+.grp { margin: 5px 0 2px; font-weight: 700; font-size: 13px; }
+ul { margin: 3px 0 4px; padding-left: 15px; }
+li { margin: 1px 0; padding-left: 0; }
+.edu-line { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.edu-line .date { white-space: nowrap; font-size: 12px; font-weight: 400; }
 
-<div class="head">
-  <h1>李松展</h1>
-  <p class="sub">哈尔滨工业大学（本部）· 未来技术学院 · 永坦班（院士特色班）· 本科三年级</p>
-  <p class="contact">
-    <span>手机 13943581356</span>　|　<span>微信 13943581356</span>　|　<span>QQ 3066537460</span><br>
-    <span>邮箱 2024111368@stu.hit.edu.cn</span>　|　<span>GitHub github.com/hajimimanb</span>
-  </p>
-</div>
+a { color: inherit; text-decoration: none; }
+.skills { font-size: inherit; line-height: inherit; }
 
-<section>
-  <h2 class="stitle">教育背景</h2>
-  <p class="row">哈尔滨工业大学（本部）　未来技术学院　永坦班（院士特色班）　本科　2024–2028</p>
-  <ul>
-    <li>学分绩 <b>22 / 192</b>（10%），具有 <b>推免（保研）资格</b></li>
-    <li>CET-6：<b>552</b></li>
-  </ul>
-</section>
-
-<section>
-  <h2 class="stitle">科研经历</h2>
-  <p class="row"><b>陈雨时教授课题组</b>｜科研学生（2025 – 至今）</p>
-  <p>参与 <b>高光谱数据增强</b> 方向科研，以深度学习为方法推进模型设计与实验验证；目前以 <b>第一作者</b> 准备相关论文。具备数据处理、模型实现、消融与对比实验、结果分析及论文写作的完整科研链路。</p>
-  <p class="row"><b>左旺孟教授课题组</b>｜本科科研实习（进行中）</p>
-  <p>开展<b>长视频生成</b>相关科研工作，研究方向包括<b>切镜头长视频生成</b>与<b>一镜到底长视频生成</b>；与陈雨时教授课题组的高光谱研究同步进行。</p>
-</section>
-
-<section>
-  <h2 class="stitle">研究兴趣</h2>
-  <p>计算机视觉 · 多模态学习 · 具身智能（Vision-Language-Action）· 世界模型</p>
-  <ul>
-    <li>视觉多模态学习：多模态表征学习、视觉-语言模型、多模态基础模型</li>
-    <li>多模态推理：跨模态理解与推理、视觉问答、多步推理</li>
-    <li>具身智能（VLA）：视觉-语言-动作模型，具身感知与决策</li>
-    <li>世界模型：可预测的世界模型、空间智能，支持规划与交互</li>
-  </ul>
-</section>
-
-<section>
-  <h2 class="stitle">未来规划</h2>
-  <p>以当前科研实习为基础，持续开展视觉生成相关研究，规划直博深造。</p>
-</section>
-
-<section>
-  <h2 class="stitle">论文 / 期刊</h2>
-  <p>无（一篇第一作者论文撰写中）</p>
-</section>
-
-<section>
-  <h2 class="stitle">荣誉</h2>
-  <p class="grp">大学</p>
-  <ul>
-    <li>软件著作权 × 1</li>
-    <li>学科奖学金 × 1</li>
-    <li>人民奖学金 × 1</li>
-    <li>国家级大学生创新创业训练计划（大创）项目 × 1</li>
-    <li>华为软件精英挑战赛（2026）：省级二等奖</li>
-    <li>昇腾AI行业创新大赛——2026电力行业算子专场：eigh 算子第三名</li>
-    <li>省级大一年度项目 × 1</li>
-    <li>全国大学生数学竞赛：省级一等奖 × 2</li>
-  </ul>
-  <p class="grp">高中（学科竞赛）</p>
-  <ul>
-    <li>计算机：省级一等奖 × 1、省级二等奖 × 1</li>
-    <li>数学：省级二等奖 × 2</li>
-    <li>物理：省级一等奖 × 1</li>
-    <li>生物：省级二等奖 × 1</li>
-    <li>化学：省级三等奖 × 1</li>
-  </ul>
-</section>
-
-</body>
-</html>
+body { font-size: 12.5px; line-height: 1.4; }
+section { margin-bottom: 7px; break-inside: auto; }
+.entry { break-inside: avoid; }
+.entry-title { margin: 6px 0 3px; font-weight: 700; font-size: 13px; }
+.meta { font-size: 11.5px; margin: 2px 0 3px; }
+.skills { font-size: inherit; line-height: inherit; }
+</style></head><body>
+<div class="head"><h1>李松展</h1>
+<p class="contact">手机 13943581356　|　微信 13943581356　|　QQ 3066537460<br>
+邮箱 2024111368@stu.hit.edu.cn　|　GitCode <a href="https://gitcode.com/lasth0pe">gitcode.com/lasth0pe</a></p></div>
+<section><h2 class="stitle">教育背景</h2>
+<p class="edu-line"><b>本科：哈尔滨工业大学（本部）｜未来技术学院 · 永坦班（院士特色班，电子信息类）</b><span class="date">2024–2028</span></p>
+<ul><li>学分绩 <b>22 / 192</b>（前11.5%），具有推免直博资格，获得过人民奖学金；预计2032年博士毕业</li>
+<li>CET-6：552；熟练阅读英文文献</li></ul></section>
+<section><h2 class="stitle">专业技能</h2><ul class="skills">
+<li>理工基础扎实，本科理工类课程均分96；高中联考数学全省第一，获7项理工类竞赛省级一、二等奖。</li>
+<li>熟悉Python、C++；初中起编程8年，获得两次信息竞赛省一；熟练掌握AI辅助编程、需求对齐、项目合作与人工审查。</li>
+<li>具备机器学习、深度学习、强化学习及计算机视觉基础，了解多模态学习与Agent协作架构。</li>
+</ul></section>
+<section><h2 class="stitle">科研经历</h2>
+<div class="entry">
+<p class="entry-title" style="font-weight:400">陈雨时教授课题组｜毕业设计 <span style="float:right;font-weight:400;font-size:12px">2026 – 至今</span></p>
+<p><b>面向计算机视觉与多模态 AI 的高光谱训练数据增强</b></p>
+<ul>
+<li>聚焦计算机视觉中的少样本图像分类，探索高光谱数据作为多模态 AI 视觉输入的增强方法。以 Vision Transformer（ViT）为主要验证模型，通过光谱解混、组成扰动与重混合生成训练样本，并按类别汇总丰度构建软标签。</li>
+<li>融合线性混合、广义双线性（GBM）及光照、大气变化模型，设计具有物理先验的增强策略；结合SLIC超像素分割定位候选分类边界，构造面向边界学习的软标签样本，正在撰写第一作者论文。</li>
+<li>在 Indian Pines、Pavia University、Salinas 三个数据集上，采用每类约50条训练样本与五次固定划分，对照 ViT、CNN 和 SVM。比较无增强、复制、噪声与不同标签形式，以 OA、AA、Kappa 和逐类精度评估增强效果。</li>
+</ul></div>
+<div class="entry">
+<p class="entry-title" style="font-weight:400">左旺孟教授课题组｜本科科研实习（直博） <span style="float:right;font-weight:400;font-size:12px">2026 – 至今</span></p>
+<p><b>MiniMax-H3多模态大模型长视频生成微调与数据构建</b></p>
+<ul>
+<li>围绕MiniMax-H3多模态大模型，开展切镜头电影类与一镜到底长视频生成的数据构建；负责素材收集与筛选流程搭建，覆盖4个电影库与4部电视剧，核验697个正片，筛选出593个技术参数达标候选，约1,043小时。</li>
+<li>参与多模态视频生成模型的领域微调实验设计与准备，围绕人物动作、镜头运动和时序连贯性设计评估维度；针对字幕、水印与清晰度制作24段可视化审查案例，支撑数据清洗、片段切分及效果评估，实验正在进行。</li>
+</ul></div></section>
+<section><h2 class="stitle">项目经历与开源贡献</h2>
+<div class="entry"><p class="entry-title">昇腾910B eigh算子开发与调优｜CANN elec-ops-inspection <span style="font-weight:400">已合入 <a href="https://gitcode.com/cann/elec-ops-inspection/merge_requests/96">#96</a> / <a href="https://gitcode.com/cann/elec-ops-inspection/merge_requests/102">#102</a></span></p>
+<ul>
+<li>基于Ascend C实现实对称矩阵特征值与特征向量分解，核心计算在AI Core Vector及片上UB完成；Host侧按32字节对齐行跨度，依据矩阵规模派发单核批处理或多核协作模式。</li>
+<li>通过向量化Householder反射、双步融合归约及多核行条带并行优化三对角化；按规模采用移位QR或分治法求解，结合输入缩放、特征值排序及向量符号归一化完成数值处理。</li>
+<li>自主搭建AI Agent驱动的算子优化迭代工作流，将AI辅助开发与人工审查结合，支撑算子实现、调试与优化的持续迭代。</li>
+</ul></div></section>
+<section><h2 class="stitle">荣誉</h2>
+<ul>
+<li>国家级大学生创新创业训练计划项目成员｜矿石智能矿岩比分析系统：负责雷达扫描结果的汇总与处理，开发配套软件，实现实时数据展示。</li>
+<li>获9项学科竞赛省级一、二等奖，覆盖数学、物理、化学、生物与编程。</li>
+<li>获得过人民奖学金。</li>
+<li>华为软件精英挑战赛三等奖：基于C++实现多边形分离向量计算的高性能方案。</li>
+<li>昇腾AI行业创新大赛 · 电力行业算子专场：初赛三等奖，决赛全国三等奖。</li>
+</ul></section>
+</body></html>
